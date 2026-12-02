@@ -1,0 +1,35 @@
+{
+  "name": "perpustakaan-smeksapur",
+  "version": "1.0.0",
+  "description": "Aplikasi Desktop Perpustakaan QR SMKN 1 Purwoasri",
+  "main": "main.js",
+  "scripts": {
+    "build": "electron-builder --win --publish never"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "id.sch.smkn1purwoasri.perpustakaan.desktop",
+    "productName": "Perpustakaan Smeksapur",
+    "publish": null,
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "icon.ico",
+      "artifactName": "Perpustakaan-Smeksapur.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Perpustakaan Smeksapur"
+    }
+  }
+}
